@@ -1,0 +1,1 @@
+The .NET Core project does not use GitHub Wikis, but includes [documentation](https://github.com/dotnet/corert/blob/master/Documentation/README.md) in the repo. We use the repo to enable the [GitHub Flow](https://guides.github.com/introduction/flow/index.html) on documentation, which the wiki does not provide. 
